@@ -1,0 +1,24 @@
+{
+  "short_name": "TalentKey.AI",
+  "name": "TalentKey.AI - AI-Powered Talent Acquisition Platform",
+  "description": "AI-powered talent acquisition and management platform for modern recruiting",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#3b82f6",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "categories": ["business", "productivity", "utilities"]
+} 
